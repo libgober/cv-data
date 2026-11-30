@@ -163,7 +163,7 @@ grants:
   - date_start: 2026
     date_end: 2027
     organization: "Consortium on the American Political Economy"
-    name: "Small Grant"
+    name: "Workshop Grant: 20 Years Since the Great Financial Crisis: Political and Policy Consequences"
     amount: "$3,000"
     source: external
     
@@ -438,6 +438,10 @@ presentations:
       role: "Chair"
 
   organizing: 
+   - title: "20 Years Since the Great Financial Crisis: Political and Policy Consequences"
+     host: "Humboldt University Berlin"
+     date: "2027-06-18"
+     role: "Co-organizer"
 
    - title: "Workshop on Business Power and Politics"
      host: "Department of Political Science, Northwestern University"
