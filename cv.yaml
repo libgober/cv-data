@@ -160,6 +160,13 @@ education:
     details: "Viola Bower Award, full-tuition scholarship"
     
 grants:
+  - date_start: 2026
+    date_end: 2027
+    organization: "Consortium on the American Political Economy"
+    name: "Small Grant"
+    amount: "$3,000"
+    source: external
+    
   - date_start: "2026"
     date_end: "2026"
     organization: Institute for Policy Research, Northwestern University
